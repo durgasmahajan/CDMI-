@@ -1,0 +1,117 @@
+.gallery {
+  width: 100%;
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+}
+
+.gallery-content {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text-section {
+  flex: 1;
+  min-width: 300px;
+  margin-right: 30px;
+}
+
+.text-section h5 {
+  color: #1f1e1e;
+  font-size: 14px;
+  margin-bottom: 0;
+  letter-spacing: 1px;
+}
+
+.text-section h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.text-section p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Student info block */
+.student-info {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.student-photo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+            display: "block";
+
+  margin-right: 15px;
+  border: 2px solid #ddd;
+}
+
+.student-text h6 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #222;
+}
+
+.student-text p {
+  margin: 2px 0 0 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.image-section {
+  flex: 1 1 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.image-section img {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 50%; /* makes the image circular */
+  border: 5px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  
+}
+
+
+
+
+@media (max-width: 768px) {
+  .gallery-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .text-section, .image-section {
+    margin-right: 0;
+    margin-bottom: 30px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+

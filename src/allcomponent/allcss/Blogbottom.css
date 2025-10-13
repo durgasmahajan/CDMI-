@@ -1,0 +1,53 @@
+.placement {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f7f7f7;
+}
+
+.placement p {
+  font-size: 18px;
+  color:rgb(34, 34, 33);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.placement h1 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.placement-logos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 10px; /* Space between logos */
+  overflow-x: auto; /* Prevent overflow on smaller screens */
+  padding: 10px 0;
+}
+
+.placement-logos img {
+  height: 80px;
+  border: 2px solid #ccc;
+  padding: 10px;
+  background-color: white;
+  transition: transform 0.2s;
+}
+
+/* Optional: Hover effect */
+.placement-logos img:hover {
+  transform: scale(1.05);
+  border-color: #333;
+}
+
+/* Responsive wrap fallback */
+@media (max-width: 768px) {
+  .placement-logos {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .placement-logos img {
+    margin: 5px;
+  }
+}

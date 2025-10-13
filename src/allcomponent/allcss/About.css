@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.top {
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0) 15% 50%, rgba(0, 0, 0, 0.04) 85%),
+    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+    url(https://www.cdmi.in/assets/front/images/about_img_bg.webp);
+  background-size: cover;
+}
+
+
+.all {
+  background-color: #FFBC06;
+  border: 2px solid #FFBC06;
+  color: #ffffff !important;
+  padding: 12px 30px;
+  display: block;
+  font-weight: 400;
+  border-radius: 0.25rem;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 18px;
+  margin: 50px auto;
+}
+
+/* About section layout */
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  gap: 20px;
+  height: 100%;
+  width: 100%;
+  justify-content: space-around;
+}
+
+/* Section title styling */
+.about_head_title {
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+  margin-left: 70px;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px #003366;
+  font-weight: bold;
+  font-size: 60px;
+}
+
+/* YouTube iframe styling */
+iframe {
+  margin-top: 5px;
+  padding: 5px;
+  border: 1px solid orange;
+  border-radius: 20px;
+  /* margin-left: 50px; */
+  animation: bounce 2s infinite;
+  box-shadow: 0 5px 20px rgba(255, 255, 255, 0.2);
+  max-width: 100%;
+}
+
+/* Year text under video */
+.year {
+  font-size: 80px;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px #003366;
+  font-weight: bold;
+  text-align: right !important;
+  text-shadow: 3px 3px 0px #fff, 5px 5px 0px #003366;
+}
+.vision {
+  margin: 10px 50px;
+  width: 38%;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.02),
+      rgba(0, 0, 0, 0) 15% 50%,
+      rgba(0, 0, 0, 0.04) 85%
+    ),
+    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+    url(https://www.cdmi.in/assets/front/images/about_img_bg.webp);
+  background-size: cover;
+}
+
+.vision_heading {
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  word-spacing: 5px;
+  color: #292b2c;
+  font-family: 'Rubik', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.vision p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 100;
+  text-align: justify;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  padding-right: 1.5rem;
+}
+
+
+ 
+
+
+
+/* Individual button styling */
+.allbtn {
+  background-color: #FFBC06;
+  border: 2px solid #FFBC06;
+  color: #ffffff !important;
+  padding: 12px 30px;
+  display: block;
+  font-weight: 400;
+  border-radius: 0.25rem;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 18px;
+  margin: 10px auto;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; /* Prevent wrapping */
+  overflow-x: auto;   /* Enable horizontal scroll if needed */
+  margin-top: 0px;
+   background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0) 15% 50%, rgba(0, 0, 0, 0.04) 85%),
+    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+    url(https://www.cdmi.in/assets/front/images/about_img_bg.webp);
+  background-size: cover;
+}
+
+.box1 {
+  height: 135px;          
+  width: 160px;         
+  border-radius: 15px;
+  border: 2px solid #FFBC06;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  flex-shrink: 0;  
+   background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0) 15% 50%, rgba(0, 0, 0, 0.04) 85%),
+    linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),
+    url(https://www.cdmi.in/assets/front/images/about_img_bg.webp);
+  background-size: cover;       
+}
+
+.box1:hover {
+  transform: translateY(-5px);
+}
+
+.box1 h1 {
+  font-size: 24px;        
+  font-weight: 700;
+  color: #0b0b0b;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.box1 p {
+  font-size: 15px;        
+  font-weight: 400;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  margin-left: 20px;
+}
+
+
+
+/* Bounce animation for iframe */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-20px);
+  }
+  60% {
+    transform: translateY(-10px);
+  }
+}

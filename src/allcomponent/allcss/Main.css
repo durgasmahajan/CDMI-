@@ -1,0 +1,36 @@
+.img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+  .custom-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background-color: rgba(171, 161, 161, 0.5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 2;
+    border-radius: 50%;
+  }
+  
+  .custom-arrow.prev {
+    left: 10px;
+  }
+  
+  .custom-arrow.next {
+    right: 10px;
+  }
+  
+  /* Hide arrows on mobile */
+  @media (max-width: 768px) {
+    .custom-arrow {
+      display: none;
+    }
+  }
