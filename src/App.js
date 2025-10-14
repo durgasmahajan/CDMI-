@@ -11,7 +11,7 @@ import About_Us from "./allcomponent/About_Us";
 import Blog from "./allcomponent/Blog";
 
 import GalleryProps from "./allcomponent/Gallaryprops";
-// import Contact from "./allcomponent/Contact";
+
 import Contactprop from "./allcomponent/Contactprop";
 
 const App = () => {
@@ -35,17 +35,3 @@ const App = () => {
 };
 
 export default App;
-
-// import React from "react";
-// import { BrowserRouter } from "react-router-dom";
-// import Main from "./allcomponent/Main";
-
-// const App = () => {
-//   return (
-//     <BrowserRouter>
-//       <Main />
-//     </BrowserRouter>
-//   );
-// };
-
-// export default App;
