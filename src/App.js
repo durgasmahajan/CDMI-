@@ -13,6 +13,7 @@ import Blog from "./allcomponent/Blog";
 import GalleryProps from "./allcomponent/Gallaryprops";
 
 import Contactprop from "./allcomponent/Contactprop";
+import Admin from "./allcomponent/Admin/Admin";
 
 const App = () => {
   return (
@@ -27,6 +28,7 @@ const App = () => {
 
         <Route path="/blog" element={<Blog />} />
         <Route path="/contact" element={<Contactprop />} />
+        <Route path="/Admin" element={<Admin />} />
       </Routes>
 
       <Footer />

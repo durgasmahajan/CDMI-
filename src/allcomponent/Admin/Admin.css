@@ -1,0 +1,74 @@
+/* *{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.Admin {
+  background-color: #ecdbd3;   
+  min-height: 70vh;
+  width: 250px;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e0b4b4; 
+  margin: 20px 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+
+.Adminbtn {
+  background-color: #d78e5a; 
+  color: #fbf8f8;               
+  padding: 10px 20px;      
+  border: none;              
+  border-radius: 5px;        
+  cursor: pointer;           
+  margin: 20px 0;           
+  font-size: 16px;           
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+
+.Adminbtn:hover {
+  background-color: #e6b800;
+}
+
+
+ */
+
+ .admin-container {
+  display: flex;             
+  gap: 30px;                  
+  padding: 20px;
+  border: 1px solid #24221f;
+
+}
+
+.admin-buttons {
+  display: flex;
+  flex-direction: column;     
+  gap: 15px;                  
+  min-width: 200px;  
+}
+
+.Adminbtn {
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #b89734;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+.Adminbtn:hover {
+  background-color: #1f0c8a;
+}
+
+.admin-content {
+  flex: 1;                   
+}
+

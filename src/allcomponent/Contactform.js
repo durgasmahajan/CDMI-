@@ -164,7 +164,7 @@ const ContactForm = () => (
             )}
           </div>
 
-          <button type="submit" disabled={isSubmitting}>
+          <button className="formbtn" type="submit" disabled={isSubmitting}>
             Submit
           </button>
         </form>

@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.Homeupdate {
+  background-color: #fdfaf6; 
+  min-height: 60vh;
+  width: 400px;
+  padding: 25px 20px;
+  border-radius: 12px;
+  border: 1px solid #d4bfa3;
+  margin: 30px auto; 
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Homeupdate h2 {
+  margin-bottom: 20px;
+  color: #160957;
+  font-size: 24px;
+}
+
+.inputField {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  resize: none; /* prevents resizing */
+  font-size: 16px;
+}
+
+.inputField:focus {
+  border-color: #160957;
+  box-shadow: 0 0 5px rgba(22, 9, 87, 0.3);
+}
+
+.button-row {
+  display: flex;
+  justify-content: space-between; /* evenly spaced buttons */
+  gap: 10px; /* space between buttons */
+}
+
+.HomeBtn {
+  flex: 1; /* all buttons take equal width */
+  padding: 10px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.updateBtn {
+  background-color: #160957; 
+}
+
+.updateBtn:hover {
+  background-color: #1f0c8a;
+}
+
+.editBtn {
+  background-color: #0077b6;
+}
+
+.editBtn:hover {
+  background-color: #005f87;
+}
+
+.deleteBtn {
+  background-color: #d62828;
+}
+
+.deleteBtn:hover {
+  background-color: #b51d1d;
+}

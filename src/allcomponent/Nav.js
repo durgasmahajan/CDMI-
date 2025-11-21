@@ -38,6 +38,9 @@ function Nav() {
         <NavLink to="/contact" className="nav-link">
           Contact
         </NavLink>
+        <NavLink to="/Admin" className="nav-link">
+          Admin
+        </NavLink>
       </nav>
     </header>
   );

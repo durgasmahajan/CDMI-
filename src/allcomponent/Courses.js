@@ -14,3 +14,18 @@ const Courses = (props) => {
 };
 
 export default Courses;
+
+// import React from "react";
+// import "./allcss/Courses.css";
+
+// const Courses = ({ img1, heading, description }) => {
+//   return (
+//     <div className="course">
+//       {img1 ? <img src={img1} alt={heading} /> : <p>No image provided</p>}
+//       <h3>{heading}</h3>
+//       <p>{description}</p>
+//     </div>
+//   );
+// };
+
+// export default Courses;
