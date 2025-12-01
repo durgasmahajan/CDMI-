@@ -52,11 +52,11 @@ function Main() {
               src={img.src}
               alt={img.alt}
               className="img"
-              style={{
-                width: "100%",
-                height: "80vh",
-                objectFit: "cover",
-              }}
+              // style={{
+              //   width: "100%",
+              //   height: "80vh",
+              //   objectFit: "cover",
+              // }}
             />
           </div>
         ))}
